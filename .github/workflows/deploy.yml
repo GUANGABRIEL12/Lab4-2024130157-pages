@@ -7,10 +7,15 @@ on:
     paths:
       - 'docs/**'
       - 'mkdocs.yml'
+      - '.github/workflows/deploy.yml'
+
+permissions:
+  contents: write
 
 jobs:
   deploy:
     runs-on: ubuntu-24.04
+
     steps:
       - name: 检出代码
         uses: actions/checkout@v5
